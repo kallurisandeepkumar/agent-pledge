@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=58.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-pledge"
+version = "0.1.0"
+description = "Deterministic Taint Tracking, Capability-Based Security (pledge/unveil), and MCP Firewall for AI Agents."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "agent-pledge contributors"}
+]
+keywords = [
+    "ai-security",
+    "prompt-injection",
+    "taint-tracking",
+    "capability-security",
+    "mcp",
+    "pledge",
+    "seccomp",
+    "information-flow-control",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0.0"]
+
+[project.scripts]
+agent-pledge = "agent_pledge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
